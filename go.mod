@@ -3,7 +3,7 @@ module zstd-learning
 go 1.25.5
 
 require (
-	github.com/klauspost/compress v1.18.2
+	github.com/klauspost/compress v1.20.2
 	github.com/prometheus/client_golang v1.23.2
 )
 
